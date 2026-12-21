@@ -1,6 +1,6 @@
 :root{--red:#d8001e;--dark:#0b0b0d;--card:#17171c;--text:#f5f5f5;--muted:#c9c9cf}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--dark);color:var(--text);line-height:1.65}
-header{background:repeating-linear-gradient(180deg,#a50012 0 34px,#111 34px 68px);padding:48px 20px;text-align:center;border-bottom:5px solid var(--red)}
+header{background:linear-gradient(rgba(5,5,8,.62),rgba(5,5,8,.78)),url('../assets/fotos/maracana-noite.jpg') center 68%/cover no-repeat;padding:48px 20px;text-align:center;border-bottom:5px solid var(--red)}
 header h1{margin:0;font-size:clamp(2rem,6vw,4rem);text-transform:uppercase;letter-spacing:.02em;text-shadow:0 3px 12px #000}
 header p{font-size:1.1rem;margin:.5rem 0 0}main{max-width:980px;margin:auto;padding:28px 20px 56px}
 a{color:#ff5a6e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
@@ -9,3 +9,5 @@ a{color:#ff5a6e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(
 article{max-width:820px;margin:auto}article h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:.3rem 0}
 .subtitle{font-size:1.25rem;color:var(--muted)}.meta{color:#aaa;font-size:.95rem}.sources{background:#141419;border-left:4px solid var(--red);padding:14px 18px;margin-top:34px}
 footer{text-align:center;color:#aaa;padding:28px;border-top:1px solid #2b2b33}.btn{display:inline-block;background:var(--red);color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700}
+
+figure{margin:26px 0}figure img{width:100%;display:block;border-radius:10px}figcaption{color:#aaa;font-size:.88rem;margin-top:8px}figcaption a{color:#ff8a97}

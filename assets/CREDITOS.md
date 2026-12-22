@@ -64,3 +64,11 @@ licença.
 - Autor: Boaventuravinicius
 - Licença: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
 - Fonte: https://commons.wikimedia.org/wiki/File:Jogo_entre_Flamengo_e_Fluminense_em_2022.jpg
+
+## Card "Troca na mesa" (22/12/2026) — bandeira no Maracanã
+- Arquivo: `assets/card-troca-pedro-gabriel.png` (fundo; mesma foto da matéria)
+- Foto: "Flamengo Bandeira Maracanã" — bandeira rubro-negra na entrada do
+  Maracanã (19/03/2006)
+- Autor: Ivan Hernández
+- Licença: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0
+- Fonte: https://commons.wikimedia.org/wiki/File:Flamengo_Bandeira_Maracan%C3%A3.jpg

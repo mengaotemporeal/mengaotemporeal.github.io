@@ -30,7 +30,7 @@ Substituir `[LINK DO BLOG]` pela URL pública do blog após a publicação do si
 ## 4. Troca Pedro Gabriel × Luiz Araújo (22/12/2026, janela do almoço)
 
 **Matéria:** `materias/troca-pedro-gabriel-luiz-araujo.html`
-**Card:** `assets/card-troca-pedro-gabriel.png`
+**Card:** `assets/card-troca-arte-propria.png`
 
 > 🔴⚫ TROCA NA MESA! O Flamengo avançou com o Grêmio: Pedro Gabriel, lateral de 19 anos, pode vir para o Mengão e Luiz Araújo ir para o Sul. Falta o acerto do atacante com o Grêmio. Você aprova, Nação? 👇 #Flamengo #CRF https://mengaotemporeal.github.io/materias/troca-pedro-gabriel-luiz-araujo.html
 

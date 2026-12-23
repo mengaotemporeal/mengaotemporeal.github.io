@@ -83,3 +83,9 @@ licença.
   - Luiz Araújo (direita, camisa do Flamengo): foto de Marcelo Cortes
     (fotógrafo do Flamengo), publicada pelo SouGrêmio —
     https://sougremio.com.br/noticias-do-gremio/gremio-aceita-condicao-luiz-araujo/
+
+### Correção de imagem — 22/12/2026
+A montagem editorial acima foi retirada do uso público na matéria, na home e
+no card. O arquivo atual é `assets/card-troca-arte-propria.png`, arte própria
+da redação, lado a lado, com selo “Rumor / sondagem • sem assinatura”, aprovada
+por Cristian em 22/12/2026.

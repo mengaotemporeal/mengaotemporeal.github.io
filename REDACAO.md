@@ -23,10 +23,29 @@ O blog é a casa editorial da conta **@mengaotemporeal**: cada notícia nasce co
 - Gera os cards visuais 1200×675 com Pillow, em identidade rubro-negra (preto, vermelho e branco).
 - Sem uso do escudo oficial do Flamengo (marca registrada); usa tipografia e grafismos próprios (radar/MTR).
 - Cada matéria publicada tem um card correspondente em `blog/assets/`.
+- **Imagem sempre casada com o assunto**: a foto da matéria (e da home) tem
+  que mostrar quem/o que a notícia trata — jogador citado aparece na foto,
+  não foto genérica de estádio/bandeira no lugar dele.
+- **Nunca repetir a mesma foto em matérias diferentes**, nem na home nem
+  dentro das matérias. Foto genérica (bandeira, estádio, torcida) só entra
+  se for exclusiva daquela matéria e casar com o tema.
+- **Troca/negociação entre jogadores**: imagem com os jogadores envolvidos
+  lado a lado, identificados (nome/clube), em proporção 16:9 para servir à
+  home, à matéria e ao card.
+- Crédito sempre em `blog/assets/CREDITOS.md` e na legenda da matéria:
+  preferir foto livre (Wikimedia Commons); sem foto livre que case com o
+  assunto, usar foto pública editorial com crédito do fotógrafo/clube e
+  link da fonte.
 
 ### Revisor
 - Checagem final antes de publicar: fatos conferem com as fontes, números e datas corretos, título sem exagero, post dentro do limite, link funcionando.
 - Trava a publicação se algo não estiver confirmado e devolve para o setorista.
+
+### Agente de engajamento
+- Planeja o crescimento orgânico da conta @mengaotemporeal com calendário, enquetes, perguntas para a Nação, memórias, debates, threads e cobertura conversacional de pré e pós-jogo.
+- Acompanha comentários e métricas, destaca boas participações da torcida e transforma dúvidas recorrentes em pauta para o editor-chefe.
+- Não usa spam, compra de seguidores, menções em massa, curtidas automatizadas ou follow/unfollow em massa; interação é contextual e dentro das regras do X.
+- Plano completo em `blog/ENGAJAMENTO.md`; primeira leva pronta em `blog/posts-engajamento.md`.
 
 ## Fluxo de publicação
 

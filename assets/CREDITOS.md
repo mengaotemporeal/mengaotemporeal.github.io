@@ -1,7 +1,10 @@
 # Créditos das imagens — Mengão em Tempo Real
 
-Todas as fotos usadas no blog, nos cards e no banner da conta @mengaotemporeal
-são de fontes livres (Wikimedia Commons), sem marca d'água de agência paga.
+As fotos de arquivo usadas no blog, nos cards e no banner da conta
+@mengaotemporeal são de fontes livres (Wikimedia Commons), sem marca d'água
+de agência paga. Exceção registrada abaixo: matéria de mercado da bola sem
+foto livre localizada dos jogadores usa foto pública editorial com crédito
+do fotógrafo/clube e link da fonte onde foi publicada.
 As fotos são de arquivo (2006–2022): até 21/12/2026 não havia no Wikimedia
 Commons foto livre da comemoração dos títulos de 2026, então usamos imagens
 marcantes do clube que conversam com cada matéria, sem apresentá-las como
@@ -65,10 +68,18 @@ licença.
 - Licença: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
 - Fonte: https://commons.wikimedia.org/wiki/File:Jogo_entre_Flamengo_e_Fluminense_em_2022.jpg
 
-## Card "Troca na mesa" (22/12/2026) — bandeira no Maracanã
-- Arquivo: `assets/card-troca-pedro-gabriel.png` (fundo; mesma foto da matéria)
-- Foto: "Flamengo Bandeira Maracanã" — bandeira rubro-negra na entrada do
-  Maracanã (19/03/2006)
-- Autor: Ivan Hernández
-- Licença: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0
-- Fonte: https://commons.wikimedia.org/wiki/File:Flamengo_Bandeira_Maracan%C3%A3.jpg
+## Matéria e card "Troca na mesa" (22/12/2026) — Pedro Gabriel × Luiz Araújo
+- Arquivos: `assets/fotos/troca-pedro-gabriel-luiz-araujo.jpg` (matéria e
+  home, 1600×900) e `assets/card-troca-pedro-gabriel.png` (card 1200×675,
+  mesma montagem)
+- Montagem lado a lado feita pela redação (recortes e tarjas com os nomes),
+  conforme a regra da casa para troca/negociação entre jogadores. Não foi
+  localizada foto livre de Pedro Gabriel; a foto livre de Luiz Araújo no
+  Wikimedia Commons é da época do Lille e não casava com a matéria, por isso
+  foram usadas fotos públicas editoriais creditadas:
+  - Pedro Gabriel (esquerda, camisa do Grêmio): foto de Lucas Uebel/Grêmio,
+    publicada pelo Jogada10 em 22/12/2026 —
+    https://jogada10.com.br/jovem-do-gremio-na-mira-do-flamengo-tem-estilo-ofensivo/
+  - Luiz Araújo (direita, camisa do Flamengo): foto de Marcelo Cortes
+    (fotógrafo do Flamengo), publicada pelo SouGrêmio —
+    https://sougremio.com.br/noticias-do-gremio/gremio-aceita-condicao-luiz-araujo/

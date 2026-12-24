@@ -38,3 +38,15 @@ Substituir `[LINK DO BLOG]` pela URL pública do blog após a publicação do si
 
 Segundo assunto forte do dia: Yuri Alberto. Segundo o Bolavip (22/12, 10h38), o Flamengo negocia com os empresários do centroavante e definiu condições: contrato de 3 a 4 anos e salário entre R$ 1,5 milhão e R$ 1,6 milhão, sem superar os vencimentos de Pedro, cuja renovação é prioridade. Fonte única até aqui — a execução da noite deve rechecar fontes antes de transformar em matéria/post, e nunca publicar em rajada com o post do almoço.
 Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yuri-alberto-e-coloca-condicoes-para-contratar-o-atacante
+
+## 5. Rodrigo Caio de volta (24/12/2026, aprovado por Cristian às 13h42)
+
+**Matéria:** `materias/rodrigo-caio-volta-comissao.html`
+**Card:** `assets/card-rodrigo-caio-volta.png`
+
+> Rodrigo Caio de volta ao Flamengo 🔴⚫
+>
+> Segundo UOL e O Globo, acertou como auxiliar fixo da comissão permanente, cuidando das bolas paradas. Início em 4 de janeiro; sem anúncio oficial.
+>
+> https://mengaotemporeal.github.io/materias/rodrigo-caio-volta-comissao.html
+> #Flamengo

@@ -50,3 +50,10 @@ Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yur
 >
 > https://mengaotemporeal.github.io/materias/rodrigo-caio-volta-comissao.html
 > #Flamengo
+
+## 6. De la Cruz deve ficar até o meio de 2027 (25/12/2026, aprovado por Cristian às 20h15)
+
+**Matéria:** `materias/de-la-cruz-deve-ficar-2027.html`
+**Card:** `assets/card-de-la-cruz-fica-2027.png`
+
+> De la Cruz deve ficar até o meio de 2027 🔴⚫ Segundo a RTI Esporte, o Peñarol não assume o salário estimado em R$ 1,6 mi/mês; o Fla exige pagamento integral e obrigação de compra. Sem proposta oficial. Você manteria? https://mengaotemporeal.github.io/materias/de-la-cruz-deve-ficar-2027.html #Flamengo

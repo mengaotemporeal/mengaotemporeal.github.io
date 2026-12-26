@@ -45,3 +45,8 @@ Toda imagem nova entra aqui antes do pacote de aprovação.
   ajustados para arte própria; sem push antes da aprovação do pacote completo.
 
 | `assets/card-troca-arte-propria.png` | Arte própria da redação, aprovada por Cristian em 22/12/2026 | Própria | OK | Usar na matéria, home e pacote do post; selo rumor/sondagem sem assinatura |
+| `assets/card-rodrigo-caio-volta.png` | Arte própria tipográfica da redação (24/12/2026) | Própria | OK — pacote aprovado por Cristian em 24/12/2026 às 13h42 | Sem foto de terceiros; selo de fontes no card |
+| `assets/card-de-la-cruz-futuro.png` | Arte própria tipográfica da redação (24/12/2026, janela da noite) | Própria | Substituída na versão atualizada de 25/12 | Sem foto de terceiros; não repetida |
+| `assets/card-de-la-cruz-fica-2027.png` | Arte própria tipográfica da redação (25/12/2026, janela do almoço) | Própria | OK — pacote aprovado por Cristian em 25/12/2026 às 20h15 | Sem foto de terceiros; não repetida |
+| `assets/card-evertton-araujo-segurado.png` | Arte própria tipográfica da redação (26/12/2026, janela da manhã) | Própria | OK — selo "Mercado • Segundo o UOL" no card | Sem foto de terceiros; não repetida |
+| `assets/card-sayago-fica-2027.png` | Arte própria tipográfica da redação (26/12/2026, janela do almoço) | Própria | OK — selo "Mercado • TyC + Olé" no card | Sem foto de terceiros; não repetida |

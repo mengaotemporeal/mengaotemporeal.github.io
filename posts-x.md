@@ -1,6 +1,6 @@
 # Posts prontos para o X — @mengaotemporeal
 
-Substituir `[LINK DO BLOG]` pela URL pública do blog após a publicação do site. Anexar o card indicado em cada post.
+Substituir `https://mengaotemporeal.github.io` pela URL pública do blog após a publicação do site. Anexar o card indicado em cada post.
 
 
 ## 1. Ano campeão
@@ -9,7 +9,7 @@ Substituir `[LINK DO BLOG]` pela URL pública do blog após a publicação do si
 **Card:** `assets/card-ano-campeao.png`  
 **Caracteres (com link placeholder):** 243
 
-> 🔴⚫ 2026 FOI RUBRO-NEGRO! Bicampeão brasileiro com 82 pontos, título confirmado na casa do Palmeiras, e tricampeão carioca com o 40º estadual. Relembre o ano do Mengão no nosso blog 👇 #Flamengo #CRF [LINK DO BLOG]/materias/ano-campeao-2026.html
+> 🔴⚫ 2026 FOI RUBRO-NEGRO! Bicampeão brasileiro com 82 pontos, título confirmado na casa do Palmeiras, e tricampeão carioca com o 40º estadual. Relembre o ano do Mengão no nosso blog 👇 #Flamengo #CRF https://mengaotemporeal.github.io/materias/ano-campeao-2026.html
 
 ## 2. Personagens
 
@@ -17,7 +17,7 @@ Substituir `[LINK DO BLOG]` pela URL pública do blog após a publicação do si
 **Card:** `assets/card-personagens.png`  
 **Caracteres (com link placeholder):** 223
 
-> ⭐ Pedro artilheiro com 21 gols, Lino autor do gol do título, Rossi herói dos pênaltis e Jardim campeão na estreia. Os personagens que fizeram 2026 estão no blog 👇 #Flamengo #CRF [LINK DO BLOG]/materias/personagens-2026.html
+> ⭐ Pedro artilheiro com 21 gols, Lino autor do gol do título, Rossi herói dos pênaltis e Jardim campeão na estreia. Os personagens que fizeram 2026 estão no blog 👇 #Flamengo #CRF https://mengaotemporeal.github.io/materias/personagens-2026.html
 
 ## 3. O que esperar de 2027
 
@@ -25,7 +25,7 @@ Substituir `[LINK DO BLOG]` pela URL pública do blog após a publicação do si
 **Card:** `assets/card-2027.png`  
 **Caracteres (com link placeholder):** 219
 
-> 🔥 A era Papa começa! Supercopa contra o Palmeiras em 24/01, busca pelo tri brasileiro e pela retomada da América. O que esperar do Mengão em 2027, no blog 👇 #Flamengo #CRF [LINK DO BLOG]/materias/o-que-esperar-2027.html
+> 🔥 A era Papa começa! Supercopa contra o Palmeiras em 24/01, busca pelo tri brasileiro e pela retomada da América. O que esperar do Mengão em 2027, no blog 👇 #Flamengo #CRF https://mengaotemporeal.github.io/materias/o-que-esperar-2027.html
 
 ## 4. Troca Pedro Gabriel × Luiz Araújo (22/12/2026, janela do almoço)
 
@@ -44,12 +44,7 @@ Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yur
 **Matéria:** `materias/rodrigo-caio-volta-comissao.html`
 **Card:** `assets/card-rodrigo-caio-volta.png`
 
-> Rodrigo Caio de volta ao Flamengo 🔴⚫
->
-> Segundo UOL e O Globo, acertou como auxiliar fixo da comissão permanente, cuidando das bolas paradas. Início em 4 de janeiro; sem anúncio oficial.
->
-> https://mengaotemporeal.github.io/materias/rodrigo-caio-volta-comissao.html
-> #Flamengo
+> Rodrigo Caio de volta ao Flamengo 🔴⚫ Segundo UOL e O Globo, acertou como auxiliar fixo da comissão permanente, cuidando das bolas paradas. Início em 4 de janeiro; sem anúncio oficial. https://mengaotemporeal.github.io/materias/rodrigo-caio-volta-comissao.html #Flamengo
 
 ## 6. De la Cruz deve ficar até o meio de 2027 (25/12/2026, aprovado por Cristian às 20h15)
 
@@ -57,3 +52,18 @@ Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yur
 **Card:** `assets/card-de-la-cruz-fica-2027.png`
 
 > De la Cruz deve ficar até o meio de 2027 🔴⚫ Segundo a RTI Esporte, o Peñarol não assume o salário estimado em R$ 1,6 mi/mês; o Fla exige pagamento integral e obrigação de compra. Sem proposta oficial. Você manteria? https://mengaotemporeal.github.io/materias/de-la-cruz-deve-ficar-2027.html #Flamengo
+
+
+## 7. Evertton Araújo segurado (26/12/2026, janela da manhã, autorização permanente de 25/12)
+
+**Matéria:** `materias/evertton-araujo-segurado-sem-jorginho.html`
+**Card:** `assets/card-evertton-araujo-segurado.png`
+
+> 🔴⚫ Segundo o UOL, o Fla segura Evertton Araújo: houve contatos pelo volante, mas o clube não quer avançar enquanto avalia o time sem Jorginho, suspenso até 15/04. Evertton dá conta, Nação? https://mengaotemporeal.github.io/materias/evertton-araujo-segurado-sem-jorginho.html
+
+## 8. Sayago fica mais um ano (26/12/2026, janela do almoço, autorização permanente de 25/12)
+
+**Matéria:** `materias/sayago-fica-mais-um-ano.html`
+**Card:** `assets/card-sayago-fica-2027.png`
+
+> 🔴⚫ Sayago fica mais um ano! Segundo TyC e Olé, Fla e River acertaram estender o empréstimo do meia de 19 anos até o fim de 2027, com opção de US$ 1 mi por 50%. Sem anúncio oficial. Vale a aposta? https://mengaotemporeal.github.io/materias/sayago-fica-mais-um-ano.html #Flamengo

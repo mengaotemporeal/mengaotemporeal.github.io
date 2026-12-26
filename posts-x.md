@@ -67,3 +67,10 @@ Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yur
 **Card:** `assets/card-sayago-fica-2027.png`
 
 > 🔴⚫ Sayago fica mais um ano! Segundo TyC e Olé, Fla e River acertaram estender o empréstimo do meia de 19 anos até o fim de 2027, com opção de US$ 1 mi por 50%. Sem anúncio oficial. Vale a aposta? https://mengaotemporeal.github.io/materias/sayago-fica-mais-um-ano.html #Flamengo
+
+## 9. Alex Luna sondagem (26/12/2026, janela da noite, autorização permanente de 25/12)
+
+**Matéria:** `materias/alex-luna-sondagem.html`
+**Card:** `assets/card-alex-luna-sondagem.png`
+
+> 🔴⚫ Sondagem por Alex Luna! Segundo a República de Alta Córdoba, Fla e Galatasaray consultaram a situação do meia de 22 anos do Instituto Córdoba. Sem proposta oficial. Vale investir? https://mengaotemporeal.github.io/materias/alex-luna-sondagem.html #Flamengo

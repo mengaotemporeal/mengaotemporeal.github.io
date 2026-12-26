@@ -50,3 +50,4 @@ Toda imagem nova entra aqui antes do pacote de aprovação.
 | `assets/card-de-la-cruz-fica-2027.png` | Arte própria tipográfica da redação (25/12/2026, janela do almoço) | Própria | OK — pacote aprovado por Cristian em 25/12/2026 às 20h15 | Sem foto de terceiros; não repetida |
 | `assets/card-evertton-araujo-segurado.png` | Arte própria tipográfica da redação (26/12/2026, janela da manhã) | Própria | OK — selo "Mercado • Segundo o UOL" no card | Sem foto de terceiros; não repetida |
 | `assets/card-sayago-fica-2027.png` | Arte própria tipográfica da redação (26/12/2026, janela do almoço) | Própria | OK — selo "Mercado • TyC + Olé" no card | Sem foto de terceiros; não repetida |
+| `assets/card-alex-luna-sondagem.png` | Arte própria tipográfica da redação (26/12/2026, janela da noite) | Própria | OK — selo "Mercado • Sondagem" no card | Sem foto de terceiros; não repetida |

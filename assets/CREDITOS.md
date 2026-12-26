@@ -89,3 +89,9 @@ A montagem editorial acima foi retirada do uso público na matéria, na home e
 no card. O arquivo atual é `assets/card-troca-arte-propria.png`, arte própria
 da redação, lado a lado, com selo “Rumor / sondagem • sem assinatura”, aprovada
 por Cristian em 22/12/2026.
+
+## Cards de arte própria da redação (sem foto de terceiros)
+- `assets/card-rodrigo-caio-volta.png` — arte própria tipográfica (24/12/2026)
+- `assets/card-de-la-cruz-fica-2027.png` — arte própria tipográfica (25/12/2026)
+- `assets/card-evertton-araujo-segurado.png` — arte própria tipográfica (26/12/2026), selo "Mercado • Segundo o UOL"
+- `assets/card-sayago-fica-2027.png` — arte própria tipográfica (26/12/2026), selo "Mercado • TyC + Olé"

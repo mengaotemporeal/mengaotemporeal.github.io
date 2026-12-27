@@ -74,3 +74,10 @@ Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yur
 **Card:** `assets/card-alex-luna-sondagem.png`
 
 > 🔴⚫ Sondagem por Alex Luna! Segundo a República de Alta Córdoba, Fla e Galatasaray consultaram a situação do meia de 22 anos do Instituto Córdoba. Sem proposta oficial. Vale investir? https://mengaotemporeal.github.io/materias/alex-luna-sondagem.html #Flamengo
+
+## 10. Renovações: versões divergem (27/12/2026, janela da manhã, autorização permanente de 25/12)
+
+**Matéria:** `materias/renovacoes-pedro-leo-rossi-varela.html`
+**Card:** `assets/card-renovacoes-versoes.png`
+
+> 🔴⚫ Renovações: segundo o Paparazzo (via Coluna do Fla), Pedro, Léo Pereira, Rossi e Varela estão encaminhados; Jorge Nicola diz que a de Léo está praticamente descartada. Quem está certo? https://mengaotemporeal.github.io/materias/renovacoes-pedro-leo-rossi-varela.html #Flamengo

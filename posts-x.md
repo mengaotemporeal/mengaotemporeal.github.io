@@ -81,3 +81,10 @@ Fonte: https://br.bolavip.com/flamengo/r-16-milhao-flamengo-decide-contratar-yur
 **Card:** `assets/card-renovacoes-versoes.png`
 
 > 🔴⚫ Renovações: segundo o Paparazzo (via Coluna do Fla), Pedro, Léo Pereira, Rossi e Varela estão encaminhados; Jorge Nicola diz que a de Léo está praticamente descartada. Quem está certo? https://mengaotemporeal.github.io/materias/renovacoes-pedro-leo-rossi-varela.html #Flamengo
+
+## 11. Luiz Araújo na mira de três clubes (27/12/2026, janela do almoço, autorização permanente de 25/12)
+
+**Matéria:** `materias/luiz-araujo-tres-clubes-sondagem.html`
+**Card:** `assets/card-luiz-araujo-tres-clubes.png`
+
+> 🔴⚫ Luiz Araújo na mira de três clubes! Segundo a RTI Esporte, Grêmio, Atlético-MG e Bahia sondaram o empresário do camisa 7. Sem proposta oficial; decisão só em 2027. Você venderia, Nação? https://mengaotemporeal.github.io/materias/luiz-araujo-tres-clubes-sondagem.html #Flamengo

@@ -52,3 +52,4 @@ Toda imagem nova entra aqui antes do pacote de aprovação.
 | `assets/card-sayago-fica-2027.png` | Arte própria tipográfica da redação (26/12/2026, janela do almoço) | Própria | OK — selo "Mercado • TyC + Olé" no card | Sem foto de terceiros; não repetida |
 | `assets/card-alex-luna-sondagem.png` | Arte própria tipográfica da redação (26/12/2026, janela da noite) | Própria | OK — selo "Mercado • Sondagem" no card | Sem foto de terceiros; não repetida |
 | `assets/card-renovacoes-versoes.png` | Arte própria tipográfica da redação (27/12/2026, janela da manhã) | Própria | OK — selo "Mercado • Paparazzo x Nicola" no card | Sem foto de terceiros; não repetida |
+| `assets/card-luiz-araujo-tres-clubes.png` | Arte própria tipográfica da redação (27/12/2026, janela do almoço) | Própria | OK — selo "Mercado • Sondagem RTI" no card | Sem foto de terceiros; não repetida |
